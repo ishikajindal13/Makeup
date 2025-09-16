@@ -34,3 +34,21 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+# Makeup Booking — Mini Web App
+
+A responsive mini web app that simulates a makeup artist booking flow. Built with Next.js + TypeScript + Tailwind.
+
+## Features
+- Mobile-first landing page with hero & creative categories
+- Artist listing per category with ratings and pricing
+- Booking form (date/time) and confirmation
+- My Bookings stored in localStorage (bonus)
+- Mock data — no backend required
+
+## Run locally
+1. Clone
+   ```bash
+   git clone <repo-url>
+   cd makeup-booking
